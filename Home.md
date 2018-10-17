@@ -4,7 +4,7 @@ Hornet-framework 具有高性能,轻量级,易于上手的PHP LMVC 开发框架.
 ## 文档 
 - [安装](安装) 
 - [使用指南](使用指南)
-- [关于 Masterlab](关于 Masterlab)
+- [关于Masterlab](关于Masterlab)
 - [关于研发团队](关于研发团队)
 - [关于我们](关于我们)
 
