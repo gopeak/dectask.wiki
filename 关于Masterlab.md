@@ -45,4 +45,4 @@
 
 9. api机制，所见皆API，方便与其他系统集成。
 
-[马上开始您的Masterlab吧](https://github.com/gopeak/masterlab)
+
