@@ -14,7 +14,16 @@ curl -o /etc/yum.repos.d/CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-
 ```
 3、之后运行yum makecache生成缓存
 
+### 安装企业级linux扩展源epel
+```
+yum install epel-release
+```
 
+### 安装webtatic源
+对centos系统不太熟练的同学，这里推荐使用webtatic来安装php
+```
+rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
+```
 
 ### Nginx安装
 ```
@@ -51,9 +60,14 @@ yum install Percona-Server-server-57
 ```
 
 ### Redis安装
+```
+yum install redis
+```
 
 ### PHP安装
-对centos系统不太熟练的同学，这里推荐使用webtatic来安装php
 
+```
+
+```
 
 
