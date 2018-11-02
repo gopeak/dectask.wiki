@@ -32,11 +32,6 @@
 ![](https://img-blog.csdn.net/20171122224023236?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvc3VwZXJrdW5rdW4=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
 
 >简单来说，产品负责人就是拥有产品的人。他负责的是产品，不仅仅是功能、特性或是文档，他与整个产品相关。产品负责人是敏捷团队的决策者。用Midtrans公司CEO Ryu Kawano Suliawan的话来说：“产品负责人就相当于小型CEO。”他或她通过指导开发团队产出最大、最好的结果，对管理的产品的成功负最大责任。
---------------------- 
-作者：感受幸福 
-来源：CSDN 
-原文：https://blog.csdn.net/superkunkun/article/details/53179496 
-版权声明：本文为博主原创文章，转载请附上博文链接！
 
 ## 2.2 事项
 >一个事项可以是软件的缺陷，一个项目的具体任务，一个需要解决的技术难题或者是需要审批的报销单据等。
