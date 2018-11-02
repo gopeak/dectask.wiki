@@ -22,7 +22,7 @@ yum install epel-release
 ### 安装webtatic源
 对centos系统不太熟练的同学，这里推荐使用webtatic来安装php
 ```
-rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
+rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 ```
 
 ### Nginx安装
