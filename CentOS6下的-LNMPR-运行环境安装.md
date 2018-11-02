@@ -22,7 +22,33 @@ yum install nginx
 ```
 
 
-### Mysql安装
+### Mysql5.7安装
+推荐使用Percona来安装mysql
+1. 安装Percona的yum源
+```
+yum install http://www.percona.com/downloads/percona-release/redhat/0.1-6/percona-release-0.1-6.noarch.rpm
+```
+2. 测试一下Percona的yum源
+```
+yum list | grep percona
+```
+你会看到如下：
+```
+...
+Percona-Server-57-debuginfo.x86_64      5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-client-57.x86_64         5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-devel-57.x86_64          5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-server-57.x86_64         5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-shared-57.x86_64         5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-shared-compat-57.x86_64  5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-test-57.x86_64           5.7.10-3.1.el7                 @percona-release-x86_64
+Percona-Server-tokudb-57.x86_64         5.7.10-3.1.el7                 @percona-release-x86_64
+...
+```
+3. 安装Percona Server (所谓的mysql)
+```
+yum install Percona-Server-server-57
+```
 
 ### Redis安装
 
