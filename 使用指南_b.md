@@ -146,7 +146,7 @@ http://masterlab.ink/
 
 ## 3.3 创建一个项目
 >在刚刚配置完的 Masterlab 系统中是没有任何项目的，在项目的界面上点击“创建项目”，选择项目类型这里选择敏捷开发，使用此项目对敏捷开发工作进行管理，能够完成新建后备任务、在冲刺阶段中组织工作、用多种报告检测进度等功能，此项目包含了一个Scrum板、一个基本敏捷工作流任务类型的配置，这些配置都能够再进行修改，如下图所示
-![](http://pm.888zb.com/doc/images/proj_01.png)
+![](http://pm.masterlab.vip/doc/images/proj_01.png)
 
 ## 3.4 项目设置
 >在项目的设置界面中，提供了基本信息、事项类型、版本、模块、标签、项目角色等设置项目设置。
@@ -155,17 +155,17 @@ http://masterlab.ink/
 >可以在项目的详细信息界面上，为项目创建模块（Module）,
 如要创建模块，可点击模块菜单，输入模块名称和说明，点击添加：
 
-![](http://pm.888zb.com/doc/images/proj_02.png)
+![](http://pm.masterlab.vip/doc/images/proj_02.png)
 
 ### 3.4.2 创建一个项目版本
 
 >如要管理项目的版本（Versions），可点击版本链接：
-![](http://pm.888zb.com/doc/images/proj_03.png)
+![](http://pm.masterlab.vip/doc/images/proj_03.png)
 
 ### 3.4.3 创建一个项目角色
 
 >如要管理项目角色，可点击项目角色链接：
-![](http://pm.888zb.com/doc/images/proj_04.png)
+![](http://pm.masterlab.vip/doc/images/proj_04.png)
 
 ## 3.6 创建一个事项
 >创建事项第一个步骤是选择项目，然后选择事项类型，填写事项的详细信息如下图所示：
