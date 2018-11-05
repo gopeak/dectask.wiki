@@ -39,7 +39,7 @@
 
 >Masterlab提供了图形化、可拖拽的工作流定制功能，用户可以通过鼠标拖拽设计工作流流程节点，在中体现在事项在生命周期内不同状态之间的变化。每个状态以矩形框表示。每个工作流跳转由箭头指引方向。如下图所示
 
-![](http://pm.888zb.com/doc/images/workflow_01.png.png)
+![](http://pm.masterlab.vip/doc/images/workflow_01.png.png)
 
 ### 2.2.2工作流方案
 >设计好工作流以后，我们需要将工作流加入到一个具体的工作流方案中去，通过工作流方案和项目绑定，这样一个个工作流才能在项目中运转起来。
@@ -135,14 +135,14 @@ Masterlab 系统中的问题涉及到两个版本字段：
 http://masterlab.ink/
 
 >打开 Masterlab 的登录界面,如下图所示：
-![](http://pm.888zb.com/doc/images/login_01.png)
+![](http://pm.masterlab.vip/doc/images/login_01.png)
 输入系统管理员的用户名和密码就可以登录 Masterlab 系统。
 输入系统管理员帐号信息后登录 Masterlab 系统，界面如下图：
-![](http://pm.888zb.com/doc/images/index_01.png)
+![](http://pm.masterlab.vip/doc/images/index_01.png)
 
 ## 3.2 创建一个组织
 >在刚刚配置完的Masterlab 系统中是没有任何组织的，通常开始使用 Masterlab 首先是创建组织，在首页上点击“创建组织”，如下图所示
-![](http://pm.888zb.com/doc/images/org_01.png)
+![](http://pm.masterlab.vip/doc/images/org_01.png)
 
 ## 3.3 创建一个项目
 >在刚刚配置完的 Masterlab 系统中是没有任何项目的，在项目的界面上点击“创建项目”，选择项目类型这里选择敏捷开发，使用此项目对敏捷开发工作进行管理，能够完成新建后备任务、在冲刺阶段中组织工作、用多种报告检测进度等功能，此项目包含了一个Scrum板、一个基本敏捷工作流任务类型的配置，这些配置都能够再进行修改，如下图所示
@@ -152,19 +152,21 @@ http://masterlab.ink/
 >在项目的设置界面中，提供了基本信息、事项类型、版本、模块、标签、项目角色等设置项目设置。
 
 ### 3.4.1 创建一个项目模块
->可以在项目的详细信息界面上，为项目创建模块（Module）,
-如要创建模块，可点击模块菜单，输入模块名称和说明，点击添加：
+>如要管理项目的版本（Versions），可点击模块链接：
+如要创建模块，可点击模块菜单，输入模块名称和说明，点击添加模块：
 
 ![](http://pm.masterlab.vip/doc/images/proj_02.png)
 
 ### 3.4.2 创建一个项目版本
 
 >如要管理项目的版本（Versions），可点击版本链接：
+如要创建模块，可点击模块菜单，输入模块名称和说明，点击添加版本：
 ![](http://pm.masterlab.vip/doc/images/proj_03.png)
 
 ### 3.4.3 创建一个项目角色
 
 >如要管理项目角色，可点击项目角色链接：
+如要创建模块，可点击项目角色菜单，输入角色名称和描述，点击添加：
 ![](http://pm.masterlab.vip/doc/images/proj_04.png)
 
 ## 3.6 创建一个事项
