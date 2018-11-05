@@ -169,78 +169,78 @@ http://masterlab.ink/
 
 ## 3.6 创建一个事项
 >创建事项第一个步骤是选择项目，然后选择事项类型，填写事项的详细信息如下图所示：
-![](http://pm.888zb.com/doc/images/issue_01.png)
+![](http://pm.masterlab.vip/doc/images/issue_01.png)
 
 填写标题、描述，选择优先级、模块、经办人，设置开始日期、截止日期等，
 填写事项的更多信息如下图所示：
 
-![](http://pm.888zb.com/doc/images/issue_02.png)
+![](http://pm.masterlab.vip/doc/images/issue_02.png)
 
 点击保存按钮即可。
 >事项创建完成后，可以编辑事项，修改标题、描述，选择优先级、模块、经办人，设置开始日期、截止日期等。
 >分配到问题的用户登录 Masterlab 系统后，在分配给我的问题列表中点击问题链接后，在问题的详细信息界面上就可以进行根据可选工作流程进行操作。
 问题详细信息界面图如下，从图中可以看出这个目前对这个事项可以修改状态和解决结果，如下图所示
-![](http://pm.888zb.com/doc/images/issue_03.png)
+![](http://pm.masterlab.vip/doc/images/issue_03.png)
 
 >事项创建后，您除了可安装可选工作流程对问题进行处理外，还可以给问题上传附件，填写备注，复制和编辑问题，如果有权限的话，还可以删除问题，创建子任务等。
 
 ## 3.7 创建一个事项类型
 >管理员可以创建/修改事项类型，点击“系统”菜单->“事项”菜单->“事项类型”菜单，可以看到系统预定义的事项类型，点击新增事项类型，如下图所示
-![](http://pm.888zb.com/doc/images/issue_05.png)
+![](http://pm.masterlab.vip/doc/images/issue_05.png)
 
 >管理员可以创建/修改事项类型方案，点击“系统”菜单->“事项”菜单->“事项类型方案”菜单，可以看到系统预定义的事项类型方案，点击新增事项类型方案，如下图所示
-![](http://pm.888zb.com/doc/images/issue_06.png)
+![](http://pm.masterlab.vip/doc/images/issue_06.png)
 
 ## 3.8 修改事项属性
 ### 3.8.1 新增/修改事项状态，如下图所示
-![](http://pm.888zb.com/doc/images/issue_08.png)
+![](http://pm.masterlab.vip/doc/images/issue_08.png)
 
 ### 3.8.2 新增/修改一个工作流，如下图所示
-![](http://pm.888zb.com/doc/images/issue_09.png)
+![](http://pm.masterlab.vip/doc/images/issue_09.png)
 
 输入工作流名称，点击“下一步“按钮，如下图所示
-![](http://pm.888zb.com/doc/images/issue_10.png)
+![](http://pm.masterlab.vip/doc/images/issue_10.png)
 
 通过定义流程状态、流程节点、流程走向等自定义工作流，点击保存按钮即可。
 
 ### 3.8.3 新增/修改工作流方案，如下图所示
-![](http://pm.888zb.com/doc/images/issue_11.png)
+![](http://pm.masterlab.vip/doc/images/issue_11.png)
 
 ### 3.8.4 新增/修改解决结果，如下图所示
-![](http://pm.888zb.com/doc/images/issue_12.png)
+![](http://pm.masterlab.vip/doc/images/issue_12.png)
 
 ### 3.8.5 新增/修改优先级，如下图所示
-![](http://pm.888zb.com/doc/images/issue_13.png)
+![](http://pm.masterlab.vip/doc/images/issue_13.png)
 
 ## 3.9 修改界面属性
 ### 3.9.1 新增/修改事项字段
 >可以自定义各个不同类型的事项界面需要显示的字段，如下图所示
-![](http://pm.888zb.com/doc/images/issue_14.png)
+![](http://pm.masterlab.vip/doc/images/issue_14.png)
 
 ### 3.9.2 修改事项界面配置
 >可以自定义各个不同类型的事项界面，如下图所示
-![](http://pm.888zb.com/doc/images/issue_15.png)
+![](http://pm.masterlab.vip/doc/images/issue_15.png)
 
 点击”创建界面配置“或”编辑界面配置“，增加、编辑、删除要显示到该事项的字段，如下图所示
-![](http://pm.888zb.com/doc/images/issue_16.png)
+![](http://pm.masterlab.vip/doc/images/issue_16.png)
 
 # 第四章 Masterlab的权限
 >打开“系统”菜单，可以看到管理员可以设置的权限如下图所示
 
-![](http://pm.888zb.com/doc/images/roles_02.png)
+![](http://pm.masterlab.vip/doc/images/roles_02.png)
 
-![](http://pm.888zb.com/doc/images/roles_03.png)
+![](http://pm.masterlab.vip/doc/images/roles_03.png)
 
 ## 4.1 创建一个用户组
 >Masterlab 系统的用户是通过 Group 来管理的，通过给组的授权，达到管理用户的目的。
 添加组的步骤：
 在管理界面上点击用户管理-用户组菜单，打开组界面，输入组名点击添加组按钮。
-![](http://pm.888zb.com/doc/images/users_01.png)
+![](http://pm.masterlab.vip/doc/images/users_01.png)
 
 
 ## 4.2 添加一个新用户
 > 在安装完 Masterlab 系统后，系统中只有一个系统管理员帐号；在创建完项目后，通常需要在 Masterlab 系统中添加其他的用户帐号，在管理界面上点击 用户管理菜单，在用户界面上再点击创建用户就可以添加新用户了。
-![](http://pm.888zb.com/doc/images/users_02.png)
+![](http://pm.masterlab.vip/doc/images/users_02.png)
 
 # Masterlab的快捷键
 ### 快捷键，又叫快速键或热键，指通过某些特定的按键、按键顺序或按键组合来完成一个操作，很多快捷键往往与如 Ctrl 键、Shift 键等配合使用。利用快捷键可以代替鼠标做一些工作，可以利用键盘快捷键打开、关闭和导航、保存等操作。Masterlab提供了如下丰富的快捷键操作
