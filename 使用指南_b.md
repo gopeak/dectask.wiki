@@ -131,8 +131,7 @@ Masterlab 系统中的问题涉及到两个版本字段：
 
 # 第三章 Masterlab的最佳实践
 ## 3.1 登录和注册
->在成功安装配置完成后，浏览器输入地址：
-http://masterlab.ink/
+>在成功安装配置完成后，浏览器输入网址
 
 >打开 Masterlab 的登录界面,如下图所示：
 ![](http://pm.masterlab.vip/doc/images/login_01.png)
