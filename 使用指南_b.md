@@ -287,7 +287,32 @@ Masterlab 系统中的问题涉及到两个版本字段：
 
 >事项页，在事项条目上按E编辑该事项，D删除该事项。
 
-# 定制或二次开发
+# 定制开发
+## 二次开发机制
+>Masterlab使用xphp+Hornet-framework框架进行开发的，Hornet-framework目的是快速的轻松的构建一个高性能,可扩展,易于维护的Web应用程序或站点。框架实现了功能强大的扩展机制、API调用机制和命令行机制。您可以使用不同的机制来实现对Masterlab功能的修改、扩展。也可以和其他的系统进行集成，也可以部署各种自动化脚本对Masterlab进行各种操作。
+
+## Masterlab的目录结构
+```
+    vendor 为composer的第三方类库 
+    lib  为非vendor的第三方类库
+    app 为项目代码
+      |--   app/classes  为逻辑实现类
+      |--   app/config   为配置文件目录，有部署 开发不同的配置可切换
+      |--   app/ctrl     控制器目录，用于编写流程控制
+      |--   app/function 为函数存放目录
+      |--   app/model    为模型类，主要用于数据库 缓存 IO 等交互
+      |--   app/public   为网站访问到目录，入口文件在此，可存放静态文件
+      |--   app/api      为api接口的控制器类
+      |--   app/storage  为存储目录,可存放临时文件 上传文件 大数据等
+      |--   app/test     测试相关目录,采用bdd自动测试框架
+      |--   app/view     视图层
+      |--   app/server   异步，队列,定时执行的服务代码
+```
+
+Hornet-framework 还实现了 如下技术架构方案
+
+![](http://wx.888zb.com/other/sys.jpg)
+
 
 # 常见问题
 ## 登录注册问题
