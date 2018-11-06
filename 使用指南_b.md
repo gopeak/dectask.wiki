@@ -250,21 +250,21 @@ Masterlab 系统中的问题涉及到两个版本字段：
 >在项目的详细信息界面中，点击迭代链接，点击左侧导航栏的某个迭代，右侧将会显示该迭代的所有事项列表，可以拖动事项的顺序进行调整，如下图所示
 ![](http://pm.masterlab.vip/doc/images/sprints_03.png)
 
-# 第四章 Masterlab的权限
+# 第四章 其他配置
+
+## 4.1 Masterlab权限设置
 >打开“系统”菜单，可以看到管理员可以设置的权限如下图所示
 
-![](http://pm.masterlab.vip/doc/images/roles_02.png)
+![](http://pm.masterlab.vip/doc/images/roles_02.png)![](http://pm.masterlab.vip/doc/images/roles_03.png)
 
-![](http://pm.masterlab.vip/doc/images/roles_03.png)
-
-## 4.1 创建一个用户组
+## 4.2 创建一个用户组
 >Masterlab 系统的用户是通过 Group 来管理的，通过给组的授权，达到管理用户的目的。
 添加组的步骤：
 在管理界面上点击用户管理-用户组菜单，打开组界面，输入组名点击添加组按钮。
 ![](http://pm.masterlab.vip/doc/images/users_01.png)
 
 
-## 4.2 添加一个新用户
+## 4.3 添加一个新用户
 > 在安装完 Masterlab 系统后，系统中只有一个系统管理员帐号；在创建完项目后，通常需要在 Masterlab 系统中添加其他的用户帐号，在管理界面上点击 用户管理菜单，在用户界面上再点击创建用户就可以添加新用户了。
 ![](http://pm.masterlab.vip/doc/images/users_02.png)
 
