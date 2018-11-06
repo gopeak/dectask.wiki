@@ -135,9 +135,11 @@ Masterlab 系统中的问题涉及到两个版本字段：
 
 >打开 Masterlab 的登录界面,如下图所示：
 ![](http://pm.masterlab.vip/doc/images/login_01.png)
-输入系统管理员的用户名和密码就可以登录 Masterlab 系统。
-输入系统管理员帐号信息后登录 Masterlab 系统，界面如下图：
+输入用户名/密码即可登录 Masterlab 系统，界面如下图：
 ![](http://pm.masterlab.vip/doc/images/index_01.png)
+
+>如果没有注册，点击注册链接，输入显示名称、邮箱地址、密码，点击确定即可，界面如下图：
+![](http://pm.masterlab.vip/doc/images/login_02.png)
 
 ## 3.2 创建一个组织
 >在刚刚配置完的Masterlab 系统中是没有任何组织的，通常开始使用 Masterlab 首先是创建组织，在首页上点击“创建组织”，如下图所示
