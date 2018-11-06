@@ -131,3 +131,11 @@ cat /etc/mysql/debian.cnf
 user     = debian-sys-maint 
 password = sKuCU0ruhYVVIs99 
 ```
+
+5. 安装redis
+
+```
+apt-get install redis-server
+
+systemctl status redis.service
+```
