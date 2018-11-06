@@ -295,4 +295,7 @@ Masterlab 系统中的问题涉及到两个版本字段：
 > 注册成功后，使用注册时的用户名/密码登录Masterlab时，如弹出提示 错误，该用户已经被禁用，此时需要联系系统管理员，在系统后台用户管理取消用户的禁用状态即可，如下图所示
 ![](http://pm.masterlab.vip/doc/images/login_03.png)
 
+## 二次开发问题
+### 如何修改开发环境数据库配置
+> 建议将远程数据库下载到本地部署，这样速度快。如要修改数据库配置，请修改\app\config\development\database.cfg.php的default节点配置即可。
 
