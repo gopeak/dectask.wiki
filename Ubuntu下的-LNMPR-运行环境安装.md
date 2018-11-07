@@ -1,12 +1,11 @@
 0. **Ubuntu版本**
 
-***
-
 18.04
+
+***
 
 1. **准备**
 
-***
 
     1. 替换系统源,用下面内容替换掉 /etc/apt/sources.list 这个文件
     ```
@@ -31,9 +30,10 @@
     ```
 
 
+***
+
 2. **安装php** 
 
-***
 
 - 添加PPA源
 ```
@@ -97,10 +97,10 @@ systemctl status php7.2-fpm.service
 ```
 
 
+***
 
 3. **安装nginx**
 
-***
 
 - 安装命令
 ```
@@ -126,9 +126,10 @@ service nginx start
 
 
 
+***
+
 4. **安装mysql**
 
-***
 
 - 安装
 ```
@@ -155,9 +156,10 @@ systemctl start mysql.service
 
 
 
+***
+
 5. **安装redis**
 
-***
 
 - 安装命令
 ```
