@@ -142,9 +142,11 @@ apt-get install percona-server-server-5.7
 ```
 systemctl stop mysql.service
 ```
-- 取消mysql的严格模式和新增对ngram的支持
-修改配置文件/etc/mysql/percona-server.conf.d/mysqld.cnf
-替换掉
+- 取消mysql的严格模式和新增对ngram的支持 
+
+修改配置文件/etc/mysql/percona-server.conf.d/mysqld.cnf 
+
+替换掉sql_mode的值和新增ngram_token_size
 ```
 sql_mode=NO_ENGINE_SUBSTITUTION,NO_ZERO_DATE,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER
 ngram_token_size=2
