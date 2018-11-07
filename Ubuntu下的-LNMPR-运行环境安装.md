@@ -114,22 +114,27 @@ service nginx start
 
 4. 安装mysql
 
+- 安装
 ```
-apt-get install mysql-server mysql-client 
-
-
+wget https://repo.percona.com/apt/percona-release_0.1-6.$(lsb_release -sc)_all.deb
+dpkg -i percona-release_0.1-6.$(lsb_release -sc)_all.deb
+apt-get update
+apt-get install percona-server-server-5.7
+```
+- 停止mysql
+```
+systemctl stop mysql.service
+```
+- 取消mysql的严格模式和新增对ngram的支持
+修改配置文件/etc/mysql/percona-server.conf.d/mysqld.cnf
+替换掉
+```
+sql_mode=NO_ENGINE_SUBSTITUTION,NO_ZERO_DATE,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER
+ngram_token_size=2
+```
+- 启动mysql
+```
 systemctl start mysql.service
-或
-service mysql start 
-
-这个命令是配置mysql 服务的。 
-mysql_secure_installation 
-
-cat /etc/mysql/debian.cnf 
-找到类似下面的语句 
-
-user     = debian-sys-maint 
-password = sKuCU0ruhYVVIs99 
 ```
 
 5. 安装redis
