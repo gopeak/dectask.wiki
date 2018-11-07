@@ -54,9 +54,26 @@ Percona-Server-test-57.x86_64           5.7.10-3.1.el7                 @percona-
 Percona-Server-tokudb-57.x86_64         5.7.10-3.1.el7                 @percona-release-x86_64
 ...
 ```
-3. 安装Percona Server (所谓的mysql)
+
+3. 安装Percona Server
 ```
 yum install Percona-Server-server-57
+```
+
+4. 停止mysql服务
+```
+systemctl stop mysql.service
+```
+5. 取消mysql的严格模式和新增对ngram的支持
+修改配置文件/etc/mysql/percona-server.conf.d/mysqld.cnf
+替换掉
+```
+sql_mode=NO_ENGINE_SUBSTITUTION,NO_ZERO_DATE,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER
+ngram_token_size=2
+```
+6. 启动mysql
+```
+systemctl start mysql.service
 ```
 
 ### Redis安装
