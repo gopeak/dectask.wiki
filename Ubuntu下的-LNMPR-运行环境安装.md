@@ -90,18 +90,24 @@ systemctl status php7.2-fpm.service
 
 3. **安装nginx**
 
+- 安装命令
 ```
 apt-get install nginx 
+```
 
-vim /etc/nginx/sites-enabled/default 
-修改这个文件 
+- 编辑配置以支持PHP-FPM
+修改这个文件  vi /etc/nginx/sites-enabled/default 
+```
+
 location ~ \.php$ { 
                 include snippets/fastcgi-php.conf; 
                 fastcgi_pass unix:/run/php/php7.2-fpm.sock; 
-  } 
-  
-然后启动 
-systemctl status nginx.service
+} 
+```
+
+- 启动nginx
+```
+systemctl start nginx.service
 或
 service nginx start 
 ```
@@ -133,8 +139,11 @@ systemctl start mysql.service
 
 5. **安装redis**
 
+- 安装命令
 ```
 apt-get install redis-server
-
-systemctl status redis.service
+```
+- 启动redis
+```
+systemctl start redis.service
 ```
