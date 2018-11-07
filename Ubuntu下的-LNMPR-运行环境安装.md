@@ -1,7 +1,7 @@
-0. Ubuntu版本
+0. **Ubuntu版本**
 18.04
 
-1. 准备
+1. **准备**
 
     1. 替换系统源,用下面内容替换掉 /etc/apt/sources.list 这个文件
     ```
@@ -25,14 +25,16 @@
     apt-get install -y vim wget
     ```
  
-2. 安装php 
+2. **安装php** 
+
+- 添加PPA源
 ```
 add-apt-repository ppa:ondrej/nginx  
 按回车继续 
 add-apt-repository ppa:ondrej/php 
 按回车继续 
 ```
-
+- apt-get安装php
 ```
 apt-get install -y php7.2 
 
@@ -73,28 +75,20 @@ apt-get install -y php7.2-ldap\
  php7.2-cli\
  php7.2-cgi 
 ```
-
+- 查看版本
 ```
-验证是否成功
 php7.2 -v 
 php-fpm7.2 -v 
 ```
 
+- 启动php-fpm
 ```
-vim /etc/php/7.2/fpm/pool.d/www.conf 
-注意，确保下面这个sock文件和nginx那个配置一样。 
-listen = /run/php/php7.2-fpm.sock 
-```
-
-
-```
-启动php-fpm 
 service php7.2-fpm start 
 或
 systemctl status php7.2-fpm.service
 ```
 
-3. 安装nginx
+3. **安装nginx**
 
 ```
 apt-get install nginx 
@@ -112,7 +106,7 @@ systemctl status nginx.service
 service nginx start 
 ```
 
-4. 安装mysql
+4. **安装mysql**
 
 - 安装
 ```
@@ -137,7 +131,7 @@ ngram_token_size=2
 systemctl start mysql.service
 ```
 
-5. 安装redis
+5. **安装redis**
 
 ```
 apt-get install redis-server
