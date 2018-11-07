@@ -295,7 +295,7 @@ Masterlab 系统中的问题涉及到两个版本字段：
 ![](http://pm.888zb.com/doc/images/issue_15.png)
 
 点击”创建界面配置“或”编辑界面配置“，增加、编辑、删除要显示到该事项的字段，如下图所示
-![](http://pm.888zb.com/doc/images/issue_16.png)
+![](http://pm.888zb.com/doc/images/issue_18.png)
 
 
 ## Masterlab的快捷键
