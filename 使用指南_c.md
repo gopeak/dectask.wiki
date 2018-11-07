@@ -183,7 +183,7 @@ Masterlab 系统中的问题涉及到两个版本字段：
 填写标题、描述，选择优先级、模块、经办人，设置开始日期、截止日期等，
 填写事项的更多信息如下图所示：
 
-![](http://pm.masterlab.vip/doc/images/issue_02.png)
+![](http://pm.masterlab.vip/doc/images/issue_17.png)
 
 点击保存按钮即可。
 >事项创建完成后，可以编辑事项，修改标题、描述，选择优先级、模块、经办人，设置开始日期、截止日期等。
