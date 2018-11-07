@@ -24,7 +24,9 @@
     apt-get install -y software-properties-common 
     apt-get install -y vim wget
     ```
- 
+
+***
+
 2. **安装php** 
 
 - 添加PPA源
@@ -88,6 +90,9 @@ service php7.2-fpm start
 systemctl status php7.2-fpm.service
 ```
 
+
+***
+
 3. **安装nginx**
 
 - 安装命令
@@ -111,6 +116,9 @@ systemctl start nginx.service
 或
 service nginx start 
 ```
+
+
+***
 
 4. **安装mysql**
 
@@ -136,6 +144,9 @@ ngram_token_size=2
 ```
 systemctl start mysql.service
 ```
+
+
+***
 
 5. **安装redis**
 
