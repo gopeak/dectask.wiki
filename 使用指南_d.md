@@ -224,13 +224,16 @@ Masterlab 系统可以用于跟踪多种不同类型的问题。系统管理员�
 # 进阶
 
 ## Masterlab权限设置
->打开“系统”菜单，可以看到管理员可以设置的权限如下图所示
+>打开“系统”菜单，可以看到管理员可以管理系统基本设置、事项管理、用户管理、项目管理等
 
-![](http://pm.masterlab.vip/doc/images/roles_02.png)![](http://pm.masterlab.vip/doc/images/roles_03.png)
+### 基本设置如下图所示
+![](http://pm.masterlab.vip/doc/images/admin_01.png)![](http://pm.masterlab.vip/doc/images/admin_02.png)![](http://pm.masterlab.vip/doc/images/admin_03.png)
+![](http://pm.masterlab.vip/doc/images/admin_04.png)![](http://pm.masterlab.vip/doc/images/admin_05.png)![](http://pm.masterlab.vip/doc/images/admin_06.png)
+![](http://pm.masterlab.vip/doc/images/admin_07.png)![](http://pm.masterlab.vip/doc/images/admin_08.png)![]
 
 
 ## 创建用户组
->Masterlab 系统的用户是通过用户组来管理的，用户组可以理解为一个权限相同的用户组织，通过给用户组的授权，达到管理用户的目的。
+>目前Masterlab 系统的用户组只是一个标签的概念，用户组可以理解为一个权限相同的用户组织，通过给用户组的授权，达到管理用户的目的。
 添加组的步骤：
 在管理界面上点击用户管理-用户组菜单，打开组界面，输入组名点击添加组按钮。
 ![](http://pm.masterlab.vip/doc/images/users_01.png)
