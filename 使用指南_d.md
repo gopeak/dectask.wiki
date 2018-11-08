@@ -6,7 +6,8 @@
 * 简单易用，二次开发：注重用户交互，扁平化风格，使用bootsrap和gitlab设计规范。
 
 ## 功能特性
-放置思维图
+![](http://pm.masterlab.vip/doc/images/sprints_04.png)
+
 
 # 基本概念
 
