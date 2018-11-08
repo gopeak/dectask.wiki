@@ -6,7 +6,7 @@
 * 简单易用，二次开发：注重用户交互，扁平化风格，使用bootsrap和gitlab设计规范。
 
 ## 功能特性
-![](http://pm.masterlab.vip/doc/images/sprints_04.png)
+![](http://pm.masterlab.vip/doc/images/featrue_01.png)
 
 
 # 基本概念
@@ -214,7 +214,10 @@ Masterlab 系统可以用于跟踪多种不同类型的问题。系统管理员�
 >在项目的详细信息界面中，点击迭代链接，点击左侧导航栏的某个迭代，右侧将会显示该迭代的所有事项列表，可以拖动事项的顺序进行调整，如下图所示
 ![](http://pm.masterlab.vip/doc/images/sprints_03.png)
 
-### 创建看板
+### 通过看板管理迭代
+>在项目的详细信息界面中，点击看板链接，可以看到通过看板形式直观的展示各个状态的事项清单，如下图所示：
+![](http://pm.masterlab.vip/doc/images/sprints_04.png)
+
 
 ## 数据和图表分析
 ### 统计数据
