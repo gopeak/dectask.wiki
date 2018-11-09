@@ -230,16 +230,16 @@ Masterlab 系统可以用于跟踪多种不同类型的问题。系统管理员�
 ![](http://pm.masterlab.vip/doc/images/admin_01.png)![](http://pm.masterlab.vip/doc/images/admin_02.png)![](http://pm.masterlab.vip/doc/images/admin_03.png)![](http://pm.masterlab.vip/doc/images/admin_04.png)
 
 ![](http://pm.masterlab.vip/doc/images/admin_05.png)![](http://pm.masterlab.vip/doc/images/admin_06.png)
-![](http://pm.masterlab.vip/doc/images/admin_07.png)![](http://pm.masterlab.vip/doc/images/admin_08.png)![]
+![](http://pm.masterlab.vip/doc/images/admin_07.png)![](http://pm.masterlab.vip/doc/images/admin_08.png)
 
 ### 项目管理如下图所示
-![](http://pm.masterlab.vip/doc/images/admin_09.png)![]
+![](http://pm.masterlab.vip/doc/images/admin_09.png)
 
 ### 事项管理如下图所示
-![](http://pm.masterlab.vip/doc/images/admin_10.png)![]
+![](http://pm.masterlab.vip/doc/images/admin_10.png)
 
 ### 用户如下图所示
-![](http://pm.masterlab.vip/doc/images/admin_11.png)![]
+![](http://pm.masterlab.vip/doc/images/admin_11.png)
 
 
 ## 创建用户组
