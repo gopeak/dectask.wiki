@@ -277,14 +277,14 @@ Masterlab 缺省提供的事项类型如下：
 ![](http://pm.888zb.com/doc/images/issue_08.png)
 
 ### 新增/修改工作流，如下图所示
-```
 ![](http://pm.888zb.com/doc/images/issue_09.png)
 
-输入工作流名称，点击“下一步“按钮，如下图所示
 ![](http://pm.888zb.com/doc/images/issue_10.png)
 
-通过定义流程状态、流程节点、流程走向等自定义工作流，点击保存按钮即可。
 ```
+输入工作流名称，通过拖动流程状态、流程节点、流程走向等自定义工作流。
+```
+
 ### 新增/修改工作流方案，如下图所示
 ![](http://pm.888zb.com/doc/images/issue_11.png)
 
@@ -297,7 +297,6 @@ Masterlab 缺省提供的事项类型如下：
 ## 修改界面属性
 ### 新增/修改事项字段
 >可以自定义各个不同类型的事项界面需要显示的字段，如下图所示
-
 ![](http://pm.888zb.com/doc/images/issue_14.png)
 
 ### 修改事项界面配置
@@ -305,7 +304,7 @@ Masterlab 缺省提供的事项类型如下：
 
 ![](http://pm.888zb.com/doc/images/issue_15.png)
 
-点击”创建界面配置“或”编辑界面配置“，增加、编辑、删除要显示到该事项的字段，如下图所示
+点击创建界面配置或编辑界面配置，增加、编辑、删除要显示到该事项的字段，如下图所示
 ![](http://pm.888zb.com/doc/images/issue_18.png)
 
 
