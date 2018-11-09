@@ -246,8 +246,29 @@ Masterlab 缺省提供的事项类型如下：
 
 # 进阶
 
-## Masterlab权限设置
->打开`系统`菜单，可以看到管理员可以管理系统`基本设置`、`项目管理`、`事项管理`、`用户管理`等
+## Masterlab高级设置
+>打开`系统`菜单，可以看到管理员可以设置以下高级功能
+```
+- 基本设置
+  - 基本设置
+  - 界面设置
+  - 安全设置
+  - 邮件设置
+  - 导入与导出
+  - 日志
+- 项目管理
+- 事项管理
+  - 事项类型
+  - 事项属性
+  - 界面设置
+- 用户管理
+  - 用户
+  - 用户组
+- 帐户
+  - 登录
+  - 注册
+  - 注册成功
+```
 
 ### 基本设置如下图所示
 ![](http://pm.masterlab.vip/doc/images/admin_01.png)![](http://pm.masterlab.vip/doc/images/admin_02.png)![](http://pm.masterlab.vip/doc/images/admin_03.png)![](http://pm.masterlab.vip/doc/images/admin_04.png)
@@ -264,15 +285,6 @@ Masterlab 缺省提供的事项类型如下：
 ### 用户管理如下图所示
 ![](http://pm.masterlab.vip/doc/images/admin_11.png)
 
-
-## 创建用户组、用户
-```
-目前Masterlab 系统的`用户组`只是一个标签的概念。
-```
-
-> Masterlab 系统默认只有一个管理员用户；通常需要在系统中创建其他的用户，在管理界面上点击 用户管理菜单，在用户界面上再点击创建用户就可以添加新用户了，如下图所示
-
-![](http://pm.masterlab.vip/doc/images/users_02.png)
 
 ## 创建事项类型
 >Masterlab系统默认了`8种事项类型`，管理员可以创建/修改事项类型，点击系统-事项-事项类型，可以看到系统预定义的事项类型，点击新增事项类型，如下图所示
