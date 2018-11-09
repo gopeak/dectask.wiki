@@ -227,8 +227,9 @@ Masterlab 系统可以用于跟踪多种不同类型的问题。系统管理员�
 >打开“系统”菜单，可以看到管理员可以管理系统基本设置、事项管理、用户管理、项目管理等
 
 ### 基本设置如下图所示
-![](http://pm.masterlab.vip/doc/images/admin_01.png)![](http://pm.masterlab.vip/doc/images/admin_02.png)![](http://pm.masterlab.vip/doc/images/admin_03.png)
-![](http://pm.masterlab.vip/doc/images/admin_04.png)![](http://pm.masterlab.vip/doc/images/admin_05.png)![](http://pm.masterlab.vip/doc/images/admin_06.png)
+![](http://pm.masterlab.vip/doc/images/admin_01.png)![](http://pm.masterlab.vip/doc/images/admin_02.png)![](http://pm.masterlab.vip/doc/images/admin_03.png)![](http://pm.masterlab.vip/doc/images/admin_04.png)
+
+![](http://pm.masterlab.vip/doc/images/admin_05.png)![](http://pm.masterlab.vip/doc/images/admin_06.png)
 ![](http://pm.masterlab.vip/doc/images/admin_07.png)![](http://pm.masterlab.vip/doc/images/admin_08.png)![]
 
 
