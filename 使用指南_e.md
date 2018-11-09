@@ -147,14 +147,10 @@ Masterlab 缺省提供的事项类型如下：
 ![](http://pm.masterlab.vip/doc/images/users_02.png)
 
 ## 登录和注册
->打开 Masterlab 的登录界面,如下图所示：
-
+- 打开 Masterlab 的登录界面,输入`用户名`、`密码`即可登录 Masterlab 系统，如下图所示：
 ![](http://pm.masterlab.vip/doc/images/login_01.png)
-输入`用户名`、`密码`即可登录 Masterlab 系统，界面如下图：
 
-![](http://pm.masterlab.vip/doc/images/index_01.png)
-
->如果没有注册，点击注册链接，输入`显示名称`、`邮箱地址`、`密码`，点击确定即可，界面如下图：
+- 点击注册链接，输入`显示名称`、`邮箱地址`、`密码`，点击确定即可，界面如下图所示：
 ![](http://pm.masterlab.vip/doc/images/login_02.png)
 
 ## 创建组织
