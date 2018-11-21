@@ -3,7 +3,7 @@ MasterLab是一款基于事项驱动和敏捷开发的项目管理工具，参�
 
 ## 文档 
 
-- [介绍](http://www.masterlab.vip/help.php)
+- [介绍](http://www.masterlab.vip/)
 - [安装](http://www.masterlab.vip/help.php?md=install) 
 - [快速上手](http://www.masterlab.vip/help.php?md=quickstart)
 - [高级](http://www.masterlab.vip/help.php?md=advanced)
